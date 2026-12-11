@@ -1,70 +1,39 @@
-# Getting Started with Create React App
+# Tela de cadastro da DIO com React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Projeto da Formação React Developer da DIO. A partir do projeto-base, implementei a tela de cadastro seguindo o layout do desafio.
 
-## Available Scripts
+## Demonstração
 
-In the project directory, you can run:
+![Tela de cadastro com os campos nome completo, e-mail e senha](docs/cadastro.png)
 
-### `npm start`
+## O que foi implementado
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- Página de cadastro na rota `/cadastro`, com layout responsivo em Styled Components.
+- Formulário com nome completo, e-mail e senha usando React Hook Form.
+- Envio dos dados com Axios para `POST /users`. O JSON Server grava o cadastro em `db.json`.
+- Botões **Entrar** e **Cadastrar** no cabeçalho e link **Fazer login** no formulário.
+- Confirmação e redirecionamento para `/login` após o cadastro, com aviso caso a API falhe.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Como rodar localmente
 
-### `npm test`
+Na raiz do projeto, instale as dependências e inicie a aplicação.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install
+npm start
+```
 
-### `npm run build`
+Em outro terminal, na mesma pasta, inicie a API de teste.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm run api
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Abra a [tela de cadastro](http://localhost:3000/cadastro), cadastre um usuário fictício e confira o registro em [`/users`](http://localhost:8001/users). Depois da confirmação, a aplicação abre a tela de login.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+A API local é destinada ao exercício. Use somente dados fictícios.
 
-### `npm run eject`
+## Referências
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- [Projeto-base da DIO](https://github.com/digitalinnovationone/trilha-react-desafio-3)
+- [Layout do desafio no Figma](https://www.figma.com/file/fvjQQNtqaUdpuNixvCZVav/DIO-CLONE?node-id=0%3A1)
